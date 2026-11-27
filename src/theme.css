@@ -1,0 +1,93 @@
+:root {
+  color: #402824;
+  background: #fffdf6;
+  --navy: #402824;
+  --teal: #a44737;
+  --teal-dark: #823629;
+  --muted: #6c796d;
+  --line: #e3e7d8;
+  --paper: #fff;
+  --canvas: #fffdf6;
+  --green: #21834f;
+  --amber: #9a6a00;
+  --red: #b83232;
+}
+
+body {
+  background: radial-gradient(ellipse at 78% 0%, #fff1bb 0, transparent 35%), var(--canvas);
+}
+
+.pill,
+.count {
+  border-color: #e8c2ad;
+  background: #fbede4;
+  color: #823629;
+}
+
+.live-dot {
+  background: #36a465;
+  box-shadow: 0 0 0 4px #36a46520;
+}
+
+.trust-icon,
+.avatar,
+.actions button {
+  background: #e9f5ec;
+  color: #21834f;
+}
+
+.card-icon {
+  background: #fbede4;
+}
+
+.login-card input:focus,
+.field input:focus,
+.field select:focus {
+  border-color: #bd7059;
+  box-shadow: 0 0 0 3px #bd705920;
+}
+
+label,
+legend {
+  color: #594039;
+}
+
+.button-secondary {
+  color: #594039;
+}
+
+.radio input {
+  accent-color: #21834f;
+}
+
+.status-approved {
+  background: #e9f5ec;
+  color: #21834f;
+}
+
+.status-pending {
+  background: #fbede4;
+  color: #823629;
+}
+
+.status-rejected,
+.actions .reject,
+.banner.error {
+  background: #f8e9e5;
+  color: #a44737;
+}
+
+.banner {
+  background: #e9f5ec;
+}
+
+::selection {
+  color: #402824;
+  background: #f0c6a9;
+}
+
+.school-logo {
+  display: block;
+  object-fit: contain;
+  padding: 5px;
+}

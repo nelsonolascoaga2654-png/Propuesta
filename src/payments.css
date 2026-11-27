@@ -1,0 +1,73 @@
+.budget-panel { margin-bottom: 22px; }
+.family-panel { margin-bottom: 22px; }
+.discount-settings-panel { margin-bottom: 22px; }
+.guidance-panel, .privacy-consent { margin-bottom: 22px; }
+.guidance-panel ol { margin: 15px 0; padding-left: 23px; color: #526774; font-size: 13px; }
+.guidance-panel li { margin: 9px 0; padding-left: 4px; line-height: 1.55; }
+.guidance-panel details { padding-top: 12px; border-top: 1px solid var(--line); color: #647681; font-size: 12px; }
+.guidance-panel summary { color: #166862; font-weight: 700; cursor: pointer; }
+.privacy-consent { max-width: 760px; margin-inline: auto; }
+.privacy-consent p, .privacy-consent li { color: #526774; font-size: 13px; line-height: 1.65; }
+.privacy-consent a, .privacy-link a { color: #166862; font-weight: 700; }
+.privacy-consent form { margin-top: 18px; }
+.privacy-consent .consent-check { display: flex; align-items: flex-start; gap: 10px; padding: 16px; border: 1px solid #dce5e1; border-radius: 9px; background: #f8faf9; font-size: 13px; line-height: 1.6; }
+.consent-check input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--teal); flex: 0 0 auto; }
+.privacy-consent button { min-height: 44px; margin-top: 14px; padding: 0 20px; border: 0; border-radius: 8px; background: var(--teal); color: #fff; font-weight: 700; cursor: pointer; }
+.privacy-consent button:hover:not(:disabled) { background: var(--teal-dark); }
+.privacy-consent button:disabled { opacity: .65; cursor: wait; }
+.legal-warning { padding: 11px 13px; border-left: 3px solid #b98426; border-radius: 4px; background: #fff8ea; color: #705323; font-size: 12px; line-height: 1.5; }
+.privacy-link { margin: 14px 0 0; font-size: 12px; }
+.sibling-discount-form { display: grid; grid-template-columns: minmax(200px, 280px) auto; align-items: end; gap: 12px; padding: 16px; border: 1px solid #e4eae7; border-radius: 10px; background: #f8faf9; }
+.sibling-discount-form .field { margin: 0; }
+.sibling-discount-form button { min-height: 44px; }
+.family-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 14px; padding: 16px; border: 1px solid #e4eae7; border-radius: 10px; background: #f8faf9; }
+.family-form .field { margin: 0; }
+.family-form .field small { display: block; margin-top: 5px; color: #89969b; font-size: 10px; }
+.family-form button { min-height: 44px; }
+.budget-form { display: flex; align-items: center; gap: 7px; min-width: 290px; }
+.budget-form input { min-width: 95px; height: 38px; padding: 7px 9px; border: 1px solid #dce5e1; border-radius: 7px; }
+.budget-form input[name="concept"] { min-width: 150px; }
+.budget-form button { min-height: 38px; padding: 7px 10px; }
+.fee-concept { margin: -10px 0 16px; color: #72818a; font-size: 11px; }
+.discount-line, .discount-total { display: flex; justify-content: space-between; gap: 10px; margin: 9px 0; color: #57756c; font-size: 11px; }
+.discount-line strong, .discount-total strong { color: #218160; white-space: nowrap; }
+.discount-total { padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; }
+.discount-hint { margin: 7px 0 12px; color: #89969b; font-size: 10px; line-height: 1.5; }
+.topbar-login { display: none; }
+.login-page { display: grid; place-items: center; width: min(100% - 48px, 1224px); min-height: calc(100vh - 46px); margin: 23px auto; }
+.login-layout { display: grid; grid-template-columns: 1.04fr .96fr; width: 100%; min-height: min(770px, calc(100vh - 46px)); max-width: none; margin: 0; gap: 0; overflow: hidden; border: 1px solid #f0ece8; border-radius: 29px; background: #fff; box-shadow: 0 20px 70px #7a1c2612; }
+.login-intro { display: flex; flex-direction: column; justify-content: flex-start; min-height: 100%; padding: clamp(34px, 5vw, 64px) clamp(30px, 5vw, 58px) 38px; color: #fff; background: linear-gradient(150deg, #c90b2f 0%, #b20a2b 53%, #970a29 100%); }
+.school-brand { display: flex; align-items: center; flex-direction: column; gap: 17px; margin: 0 0 40px; text-align: center; }
+.school-logo { display: grid; place-items: center; width: 142px; height: 142px; border: 7px solid #fff; border-radius: 50%; background: #fff; color: #a40c2b; box-shadow: 0 8px 25px #4b061e35; font: 800 24px Manrope,sans-serif; letter-spacing: 1px; }
+.school-brand strong { display: block; font: 800 18px Manrope,sans-serif; }
+.school-brand span { display: block; margin-top: 7px; color: #ffe8ed; font-size: 14px; }
+.login-intro h1 { max-width: 560px; margin: 0 0 17px; color: #fff; font: 800 clamp(32px, 4vw, 42px)/1.12 Manrope,sans-serif; letter-spacing: -1.4px; }
+.login-intro>p:not(.login-security) { max-width: 530px; margin: 0; color: #fff0f3; font-size: 16px; line-height: 1.65; }
+.login-features { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.login-features span { padding: 9px 13px; border: 1px solid #ffffff55; border-radius: 99px; background: #ffffff1c; color: white; font-size: 12px; font-weight: 700; }
+.login-intro .login-security { margin: auto 0 0; padding-top: 30px; color: #ffe8ed; font-size: 12px; }
+.login-card { display: flex; flex-direction: column; justify-content: center; width: 100%; max-width: none; padding: clamp(36px, 6vw, 72px); border: 0; border-radius: 0; box-shadow: none; }
+.login-card h2 { margin: 0 0 5px; color: #201c1d; font: 800 34px Manrope,sans-serif; letter-spacing: -1px; }
+.login-card>.muted { margin: 0 0 32px; color: #73808a; font-size: 15px; }
+.login-card form { display: grid; gap: 10px; }
+.login-card form>label { margin-top: 9px; color: #29333b; font-size: 14px; font-weight: 700; }
+.login-input-wrap { display: grid; grid-template-columns: 50px minmax(0, 1fr); min-height: 54px; overflow: hidden; border: 1px solid #e5ded5; border-radius: 12px; background: #fff; transition: border-color .15s, box-shadow .15s; }
+.login-input-wrap:focus-within { border-color: #b70c2e; box-shadow: 0 0 0 3px #b70c2e18; }
+.login-input-wrap>span { display: grid; place-items: center; background: #fcf8f1; color: #667888; font-size: 20px; }
+.login-input-wrap input, .login-input-wrap select { width: 100%; min-width: 0; height: 100%; padding: 0 14px; border: 0; outline: 0; background: transparent; color: #25313a; font: inherit; }
+.login-input-wrap input:focus, .login-input-wrap select:focus { box-shadow: none; }
+.login-card form>button { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; margin-top: 15px; border: 0; border-radius: 12px; background: linear-gradient(100deg, #c90b2f, #a5072b); color: #fff; font-size: 16px; font-weight: 800; box-shadow: 0 10px 24px #b40d2d25; cursor: pointer; }
+.login-card form>button:disabled { opacity: .65; cursor: wait; }
+.login-card .fine-print { margin: 22px 0 0; color: #78838b; font-size: 12px; line-height: 1.5; }
+.login-copyright { margin: 26px 0 0; padding-top: 20px; border-top: 1px solid #e8e2dc; color: #78838b; font-size: 12px; text-align: center; }
+.login-copyright strong { color: #a40c2b; }
+.login-footer-hidden { display: none; }
+.receipt-link { color: #166862; font-size: 11px; font-weight: 700; text-decoration: none; }
+.receipt-link:hover { text-decoration: underline; }
+.field input[type="file"] { height: auto; min-height: 44px; padding: 8px; font-size: 12px; }
+.obligation-create { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 12px; margin: 18px 0; padding: 16px; border: 1px solid #e4eae7; border-radius: 10px; background: #f8faf9; }
+.obligation-create button { min-height: 44px; }
+@media (max-width: 800px) { .obligation-create, .family-form { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 800px) { .family-form { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .budget-form { flex-wrap: wrap; min-width: 260px; } .obligation-create, .family-form, .sibling-discount-form { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .login-page { width: min(100% - 28px, 560px); min-height: auto; margin: 14px auto; } .login-layout { grid-template-columns: 1fr; min-height: 0; border-radius: 22px; } .login-intro { min-height: 360px; padding: 30px; } .school-brand { margin-bottom: 25px; } .school-logo { width: 100px; height: 100px; } .login-intro h1 { font-size: 32px; } .login-intro .login-security { padding-top: 20px; } .login-card { padding: 32px 28px; } .login-card h2 { font-size: 29px; } }

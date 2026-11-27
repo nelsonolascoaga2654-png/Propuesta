@@ -1,0 +1,32 @@
+{
+  "name": "control-pagos-institucion",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0 <25.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c blue,green \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "node --watch --disable-warning=ExperimentalWarning server.js --api-only",
+    "dev:web": "vite --host 127.0.0.1 --strictPort",
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "admin:create": "node --disable-warning=ExperimentalWarning scripts/create_account.js admin",
+    "parent:create": "node --disable-warning=ExperimentalWarning scripts/create_account.js parent",
+    "student:create": "node --disable-warning=ExperimentalWarning scripts/create_student.js",
+    "build": "vite build",
+    "build:xampp": "npm run build && node scripts/build_xampp.js",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^5.4.14"
+  }
+}
